@@ -1,8 +1,8 @@
 # Generated from packaging/homebrew/yardsort.rb.in in https://github.com/joaoh82/yardsort by the
 # release workflow. Please send changes there rather than editing this copy.
 cask "yardsort" do
-  version "0.40.0"
-  sha256 "bd2a7de665e63508b89379e29c1161152e47af9a0e91a96675c88977874ae24f"
+  version "0.41.0"
+  sha256 "431c7828ad994b43980404411a51f700222eed2be615157f972f56999e2ab169"
 
   url "https://github.com/joaoh82/yardsort/releases/download/v#{version}/Yardsort_#{version}_universal.dmg"
   name "Yardsort"
